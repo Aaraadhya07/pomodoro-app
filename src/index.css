@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent: #F89A00;
+  --sand: #B7A694;
+  --coral: #ED8451;
+  --olive: #908635;
+  --lime: #B0B039;
+}
